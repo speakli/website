@@ -28,7 +28,6 @@ const HERO_LOGOS = [
   { src: "/logos/hero/homage.png",           alt: "Groupe Hom'Age",             h: 36 },
   { src: "/logos/hero/pervenches.png",       alt: "Résidence les Pervenches",   h: 34 },
   { src: "/logos/hero/emera.png",            alt: "Emera",                      h: 26 },
-  { src: "/logos/hero/emeis.png",            alt: "emeis",                      h: 50 },
 ];
 const HERO_TRACK = [...HERO_LOGOS, ...HERO_LOGOS];
 
