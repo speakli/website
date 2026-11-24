@@ -10,7 +10,6 @@ const CLIENT_LOGOS = [
   { src: "/logos/clients/fleurs-bleues.jpg", alt: "Les Pâtes des Fleurs Bleues" },
   { src: "/logos/homage-group.png",          alt: "Groupe Hom'Age" },
   { src: "/logos/pervenches-homage.png",     alt: "Résidence les Pervenches" },
-  { src: "/logos/clients/mdf.png",           alt: "Maisons de Famille" },
   { src: "/logos/clients/emera.png",         alt: "Emera" },
 ];
 
@@ -28,7 +27,6 @@ const HERO_LOGOS = [
   { src: "/logos/hero/fleurs-bleues.png",    alt: "Les Fleurs Bleues",          h: 50 },
   { src: "/logos/hero/homage.png",           alt: "Groupe Hom'Age",             h: 36 },
   { src: "/logos/hero/pervenches.png",       alt: "Résidence les Pervenches",   h: 34 },
-  { src: "/logos/hero/mdf.png",              alt: "Maisons de Famille",         h: 38 },
   { src: "/logos/hero/emera.png",            alt: "Emera",                      h: 26 },
   { src: "/logos/hero/emeis.png",            alt: "emeis",                      h: 50 },
 ];
