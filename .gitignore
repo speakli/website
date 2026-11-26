@@ -49,3 +49,5 @@ Images Website Claude 2/
 public/videos/*.mp4
 public/videos/*.mov
 public/videos/*.webm
+# Exception : replay BFM Business compressé (22,6 Mo, < limite GitHub de 100 Mo)
+!public/videos/bfm-business-tech-and-co-bien-vieillir.mp4

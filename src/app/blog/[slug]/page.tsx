@@ -325,6 +325,21 @@ export default async function BlogArticlePage({
               </div>
             )}
 
+            {/* Self-hosted video */}
+            {article.video && (
+              <div className="mb-12 rounded-2xl overflow-hidden bg-black aspect-video">
+                <video
+                  src={article.video.src}
+                  poster={article.video.poster}
+                  title={article.title}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-full"
+                />
+              </div>
+            )}
+
             {/* Separator */}
             <div className="border-t mb-10" style={{ borderColor: "var(--sp-100)" }} />
 

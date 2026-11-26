@@ -27,6 +27,7 @@ export interface BlogArticle {
   cardBg: string;
   gallery?: BlogImage[];
   youtubeUrl?: string;
+  video?: { src: string; poster: string }; // self-hosted MP4 (public/videos), played with the native <video> player
   externalLink?: { label: string; href: string };
   pressLinks?: { source: string; label: string; href: string }[]; // « Ils en parlent » : articles de presse et pages officielles
   content: BlogSection[];
@@ -83,6 +84,63 @@ export function parseFrenchDateToISO(display: string): string | undefined {
 }
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  {
+    slug: "bfm-business-tech-and-co-startups-bien-vieillir",
+    title: "BFM Business, Tech & Co : « Les startups au service du bien vieillir »",
+    metaTitle: "Speakli sur BFM Business (Tech & Co) : les startups au service du bien vieillir",
+    metaDescription:
+      "Invité de Tech & Co sur BFM Business, Ruben Weinstein présente Speakli : la voix et l'IA pour que les soignants documentent leurs soins en temps réel, sans saisie manuelle.",
+    category: "Médias",
+    categoryBg: "#F0FFF4",
+    categoryColor: "#276749",
+    date: "24 novembre 2026",
+    excerpt:
+      "Invité de Tech & Co, la quotidienne sur BFM Business, Ruben Weinstein a présenté Speakli aux côtés de SunWaves-MedTech et DomiCare : comment la voix et l'IA permettent aux soignants de documenter leurs soins en temps réel.",
+    coverLogo: "/photos/blog/bfm-business-tech-and-co.jpg",
+    coverIsPhoto: true,
+    cardBg: "#0b1f4d",
+    video: {
+      src: "/videos/bfm-business-tech-and-co-bien-vieillir.mp4",
+      poster: "/photos/blog/bfm-business-tech-and-co.jpg",
+    },
+    externalLink: {
+      label: "Voir l'émission complète sur BFM Business",
+      href: "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-les-startups-au-service-du-bien-vieillir-24-11_VN-202611240991.html",
+    },
+    content: [
+      {
+        heading: "Tech & Co consacre une émission au bien vieillir",
+        paragraphs: [
+          "Le 24 novembre 2026, Ruben Weinstein, directeur général et cofondateur de Speakli, était l'invité de Tech & Co, la quotidienne, sur BFM Business, pour une émission consacrée aux startups au service du bien vieillir.",
+          "Il partageait le plateau avec Philippe Dedrie, de SunWaves-MedTech, et Hugo Peeters, de DomiCare : trois startups, trois approches complémentaires pour mieux accompagner le grand âge.",
+        ],
+      },
+      {
+        heading: "Trois défis pour les établissements",
+        paragraphs: [
+          "Le constat posé à l'antenne est connu des directions d'établissement : il y a de plus en plus de personnes vulnérables et dépendantes à accompagner, les soignants manquent, et jusqu'à un tiers de leur temps part dans la documentation de leur journée.",
+        ],
+      },
+      {
+        heading: "La réponse de Speakli : documenter en parlant",
+        paragraphs: [
+          "Speakli s'appuie sur la voix et l'intelligence artificielle pour que les soignants documentent leurs soins en temps réel, simplement en parlant, sans saisie manuelle.",
+          "L'émission a montré l'application en situation : le soignant dicte sa transmission naturellement, l'IA la structure en transmission ciblée (données, actions, résultats) en détectant le résident concerné, et l'équipe qui prend son poste retrouve ce qui s'est passé en son absence.",
+        ],
+      },
+      {
+        heading: "Rendez-vous à Silver Economie Expo",
+        paragraphs: [
+          "Merci à François Sorel, Léa Benaim, Patrice Lassalle-Bareilles et à Silver Economie Expo pour cet échange.",
+          "L'équipe Speakli sera présente à Silver Economie Expo les 1er et 2 décembre 2026, à Paris Expo Porte de Versailles, Hall 5.1, sur le Village Silver Valley. Venez nous rencontrer pour une démonstration.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { label: "Speakli lauréat du prix Silver Valley 2026", href: "/blog/silver-valley-laureat-2026" },
+      { label: "Le Grand Entretien : « Traçabilité vocale, l'IA au service du care »", href: "/blog/grand-entretien-frederic-serriere-tracabilite-vocale" },
+    ],
+  },
   {
     slug: "jnis-2026-etude-usage-gcsms-comete-bretagne",
     title: "JNIS 2026 : dérisquer l'IA en EHPAD grâce à une étude d'usage, avec le GCSMS Comète Bretagne",
