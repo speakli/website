@@ -56,7 +56,7 @@ export default function Hero() {
   return (
     // overflow-x « clip » (et non hidden) : hidden ferait du header une zone défilante qui
     // capterait la molette tant que le texte est en train d'apparaître.
-    <section ref={sectionRef} className="hero-video relative min-h-[100svh] flex flex-col pt-16" style={{ overflowX: "clip" }}>
+    <section ref={sectionRef} className="hero-video relative min-h-[calc(100svh-var(--topbar-h))] flex flex-col pt-16" style={{ overflowX: "clip" }}>
       {/* Vidéo de fond muette, lue une fois ; HeroDocGen la relance à chaque cycle d'animation */}
       <video
         ref={videoRef}

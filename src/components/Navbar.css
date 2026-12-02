@@ -7,6 +7,20 @@
   border-bottom: 1px solid transparent; transition: border-color 0.3s ease, background 0.3s ease;
   color: var(--sp-900);
 }
+/* Bandeau d'annonce défilant */
+.snav-top { height: var(--topbar-h); overflow: hidden; display: flex; align-items: center; background: var(--sp-800); color: #fff; }
+.snav-top__track { display: flex; width: max-content; animation: snavTop 40s linear infinite; }
+.snav-top:hover .snav-top__track { animation-play-state: paused; }
+.snav-top__group { display: flex; flex: none; }
+.snav-top__item { display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.01em; white-space: nowrap; }
+.snav-top__dot { width: 5px; height: 5px; border-radius: 50%; background: var(--sp-300); }
+@keyframes snavTop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .snav-top { justify-content: center; }
+  .snav-top__track { animation: none; width: auto; }
+  .snav-top__track > :last-child, .snav-top__item:not(:first-child), .snav-top__dot { display: none; }
+  .snav-top__item { padding: 0 16px; white-space: normal; text-align: center; }
+}
 .snav.is-scrolled { border-bottom-color: rgba(26, 46, 73, 0.12); }
 .snav__in {
   max-width: 72rem; margin: 0 auto; height: 72px; padding: 0 24px;
@@ -90,7 +104,7 @@
 /* Menu mobile plein écran : accordéons, langue, boutons d'action */
 /* Le menu ne prend que la hauteur de son contenu : la page reste visible dessous (cf. Vocca) */
 .snav__drawer {
-  position: fixed; left: 0; right: 0; top: calc(64px + env(safe-area-inset-top, 0px));
+  position: fixed; left: 0; right: 0; top: calc(64px + var(--topbar-h) + env(safe-area-inset-top, 0px));
   max-height: 75svh; overflow-y: auto; overscroll-behavior: contain;
   background: #fff; padding: 4px 22px 22px; display: flex; flex-direction: column;
   box-shadow: 0 24px 40px -20px rgba(4, 20, 70, 0.35);
@@ -106,7 +120,7 @@
 .snav__drawer.is-on > :nth-child(3) { transition-delay: 0.14s; }
 .snav__drawer.is-on > :nth-child(4) { transition-delay: 0.18s; }
 /* Voile léger sur la page derrière le menu ; un clic dessus referme le menu */
-.snav__backdrop { position: fixed; inset: 0; top: calc(64px + env(safe-area-inset-top, 0px)); background: rgba(5, 18, 42, 0.25); opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s; }
+.snav__backdrop { position: fixed; inset: 0; top: calc(64px + var(--topbar-h) + env(safe-area-inset-top, 0px)); background: rgba(5, 18, 42, 0.25); opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s; }
 .snav__backdrop.is-on { opacity: 1; visibility: visible; }
 .snav-acc { border-bottom: 1px solid rgba(26, 46, 73, 0.08); }
 .snav-acc__head {
@@ -141,6 +155,7 @@
   .snav.is-open { background: #fff; }
 }
 @media (max-width: 640px) {
+  .snav-top__item { font-size: 12.5px; gap: 20px; padding-right: 20px; }
   .snav__in { padding: 0 16px; gap: 12px; }
   .snav__brand img { height: 28px; }
 }

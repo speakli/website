@@ -117,6 +117,26 @@ function Dropdown({ label, items, go }: { label: string; items: Item[]; go: (t: 
   );
 }
 
+// Bandeau d'annonce défilant (droite → gauche) au-dessus de la barre, inspiré de voize.ai
+// Hauteur réservée par --topbar-h (globals.css) : la retirer en même temps que le bandeau
+function TopBar({ text }: { text: string }) {
+  const group = (
+    <span className="snav-top__group">
+      {Array.from({ length: 4 }, (_, i) => (
+        <span key={i} className="snav-top__item">{text}<span className="snav-top__dot" /></span>
+      ))}
+    </span>
+  );
+  return (
+    <div className="snav-top" role="region" aria-label={text}>
+      <div className="snav-top__track" aria-hidden>
+        {group}
+        {group}
+      </div>
+    </div>
+  );
+}
+
 export default function Navbar() {
   const router = useRouter();
   const { t } = useLanguage();
@@ -169,6 +189,7 @@ export default function Navbar() {
 
   return (
     <header className={`snav${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
+      <TopBar text={n.topbar} />
       <div className="snav__in">
         <Link
           className="snav__brand"

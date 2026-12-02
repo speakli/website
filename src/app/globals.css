@@ -2,6 +2,7 @@
 
 :root {
   /* Speakli brand palette — light to dark */
+  --topbar-h: 34px;   /* bandeau d'annonce défilant au-dessus de la barre (Navbar) ; 0px pour le retirer */
   --sp-50:  #EAF3FF;
   --sp-100: #D4E8FF;
   --sp-200: #A8CFFF;
@@ -25,6 +26,7 @@ html {
 }
 
 body {
+  padding-top: var(--topbar-h);
   background: #FAFAF7;
   color: var(--sp-900);
   font-family: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
