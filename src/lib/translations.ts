@@ -29,7 +29,7 @@ const fr = {
     demo: "Réserver une démo",
     menu_open: "Ouvrir le menu",
     menu_close: "Fermer le menu",
-    topbar: "Speakli sera à Solicare les 9 et 10 décembre, sur le stand L03. Venez nous rencontrer",
+    topbar: "Speakli sera à Solicare les 9 et 10 décembre, sur le stand L03. Venez nous rencontrer !",
   },
   hero: {
     docgen: {
@@ -517,7 +517,7 @@ const fr = {
   },
   events: {
     eyebrow: "Évènements",
-    title: "Venez nous rencontrer",
+    title: "Venez nous rencontrer !",
     accent: "sur les salons.",
     lede: "Démonstration en direct, échanges avec l'équipe : retrouvez Speakli sur les prochains rendez-vous du secteur.",
     more: "Infos et inscription",
@@ -590,7 +590,7 @@ const en: Translations = {
     demo: "Book a demo",
     menu_open: "Open menu",
     menu_close: "Close menu",
-    topbar: "Speakli will be at Solicare on December 9 and 10, booth L03. Come and meet us",
+    topbar: "Speakli will be at Solicare on December 9 and 10, booth L03. Come and meet us!",
   },
   hero: {
     docgen: {
@@ -1077,7 +1077,7 @@ const en: Translations = {
   },
   events: {
     eyebrow: "Events",
-    title: "Come and meet us",
+    title: "Come and meet us!",
     accent: "at the trade shows.",
     lede: "Live demos and time with the team: meet Speakli at the sector's upcoming events.",
     more: "Details and registration",
