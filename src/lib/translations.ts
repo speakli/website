@@ -29,7 +29,7 @@ const fr = {
     demo: "Réserver une démo",
     menu_open: "Ouvrir le menu",
     menu_close: "Fermer le menu",
-    topbar: "Speakli sera à Solikair les 9 et 10 décembre. Venez nous rencontrer",
+    topbar: "Speakli sera à Solicare les 9 et 10 décembre. Venez nous rencontrer",
   },
   hero: {
     docgen: {
@@ -590,7 +590,7 @@ const en: Translations = {
     demo: "Book a demo",
     menu_open: "Open menu",
     menu_close: "Close menu",
-    topbar: "Speakli will be at Solikair on December 9 and 10. Come and meet us",
+    topbar: "Speakli will be at Solicare on December 9 and 10. Come and meet us",
   },
   hero: {
     docgen: {

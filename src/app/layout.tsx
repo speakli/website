@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Source_Serif_4 } from "next/font/google";
+import { Geist, Manrope, Source_Serif_4 } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import Providers from "@/components/Providers";
@@ -9,6 +9,13 @@ const geist = Geist({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-geist",
+});
+// Bandeau d'annonce défilant (Navbar) : Manrope
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  display: "swap",
+  variable: "--font-manrope",
 });
 const serif = Source_Serif_4({
   subsets: ["latin"],
@@ -170,7 +177,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${geist.variable} ${serif.variable}`}>
+    <html lang="fr" className={`${geist.variable} ${manrope.variable} ${serif.variable}`}>
       <head>
         <script
           type="application/ld+json"

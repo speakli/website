@@ -8,12 +8,12 @@
   color: var(--sp-900);
 }
 /* Bandeau d'annonce défilant */
-.snav-top { height: var(--topbar-h); overflow: hidden; display: flex; align-items: center; background: var(--sp-800); color: #fff; }
+.snav-top { height: var(--topbar-h); overflow: hidden; display: flex; align-items: center; background: var(--sp-500); color: #fff; font-family: var(--font-manrope), var(--font-geist), sans-serif; }
 .snav-top__track { display: flex; width: max-content; animation: snavTop 40s linear infinite; }
 .snav-top:hover .snav-top__track { animation-play-state: paused; }
 .snav-top__group { display: flex; flex: none; }
-.snav-top__item { display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.01em; white-space: nowrap; }
-.snav-top__dot { width: 5px; height: 5px; border-radius: 50%; background: var(--sp-300); }
+.snav-top__item { display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; font-size: 13.5px; font-weight: 700; letter-spacing: 0.01em; white-space: nowrap; }
+.snav-top__dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255, 255, 255, 0.7); }
 @keyframes snavTop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .snav-top { justify-content: center; }
